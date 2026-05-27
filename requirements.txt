@@ -1,0 +1,16 @@
+# Python Requirements
+# Energy Trade Analysis
+# Install with: pip install -r requirements.txt
+
+pandas>=1.3.0
+numpy>=1.21.0
+matplotlib>=3.4.0
+seaborn>=0.11.2
+scikit-learn>=0.24.2
+xgboost>=1.5.0
+
+# Python version: 3.7+
+# Google Colab compatible
+# Dataset: International Energy Statistics CSV (~124 MB)
+# Available from Kaggle or UN Data portal
+# Note: Loading the full 1.19M row dataset requires ~2GB RAM
